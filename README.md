@@ -5,13 +5,13 @@
 Facts about Mika:
 
 - 🏡 Germany
-- 🍰 18y/o
+- 🍰 19y/o
 
 ---
 
 #### Currently working on:
-- 💁 Personal Website (https://mikaberger.de)
-- 💻 Nexus Solutions: (https://cloudsolutions.nexus)
+- 💁 Eventtech Website (https://mb-eventtech.de)
+- 💻 RentIQ: (https://rent-iq.app)
 
 ---
 
